@@ -1,0 +1,6 @@
+{
+  "name": "EcoScribe",
+  "description": "Plataforma profissional de transcrição contínua integrada com Azure Cognitive Speech para economia, relatórios financeiros e atas de reuniões.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
